@@ -1,6 +1,6 @@
 {
 	"name": "react-native-share-menu-remake",
-	"version": "7.1.5",
+	"version": "7.1.6",
 	"description": "Add your app as a target for sharing from other apps and write iOS Share Extensions in React Native.",
 	"keywords": [
 		"react-component",
